@@ -1,2 +1,8 @@
+User-agent: facebookexternalhit
+Allow: /victor/
+
+User-agent: WhatsApp
+Allow: /victor/
+
 User-agent: *
 Disallow: /

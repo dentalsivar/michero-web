@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="es-SV">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Victor Castillo · MiChero Dental</title>
+<meta name="description" content="Agende una demo de MiChero Dental, el sistema para clínicas dentales hecho en El Salvador.">
+<meta name="theme-color" content="#1B84FF">
+<!-- vista previa al compartir (WhatsApp, Facebook, etc.) -->
+<meta property="og:type" content="profile">
+<meta property="og:site_name" content="MiChero Dental">
+<meta property="og:title" content="Victor Castillo · MiChero Dental">
+<meta property="og:description" content="Agende una demo del sistema para clínicas dentales hecho en El Salvador.">
+<meta property="og:url" content="https://dental.micherotech.com/victor/">
+<meta property="og:image" content="https://dental.micherotech.com/victor/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Victor Castillo, cofundador de MiChero Dental">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../img/logos/favicon.png">
+<link rel="apple-touch-icon" href="victor.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --primary: #1B84FF; --primary-dark: #1366CC; --primary-light: #EDF5FD;
+    --secondary: #43CED7; --secondary-light: #E6F9FA; --teal-ink: #0E7C84;
+    --ink: #0E2A4D; --text: #3A4752; --muted: #66798F; --bg: #EEF5F9; --card: #fff; --line: #DFE7EF;
+    --wa: #1FAF5A;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { -webkit-text-size-adjust: 100%; }
+  body { font-family: "Poppins", system-ui, -apple-system, "Segoe UI", sans-serif; background: var(--bg); color: var(--text); -webkit-font-smoothing: antialiased; min-height: 100vh; }
+  button, input { font: inherit; color: inherit; }
+  a { color: inherit; }
+  .marco { max-width: 460px; margin: 0 auto; padding: 0 0 40px; }
+
+  /* cabecera */
+  .cab { position: relative; overflow: hidden; color: #fff; padding: 22px 20px 92px; background: linear-gradient(160deg, var(--primary) 0%, var(--primary-dark) 100%); border-radius: 0 0 32px 32px; }
+  .cab::before { content: ""; position: absolute; inset: 0; background: radial-gradient(circle at 90% 0%, rgba(67, 206, 215, .55), transparent 55%); }
+  .cab::after { content: ""; position: absolute; right: -70px; bottom: -90px; width: 240px; height: 240px; border-radius: 50%; border: 10px solid rgba(255, 255, 255, .08); }
+  .cab > * { position: relative; z-index: 1; }
+  .barra { display: flex; justify-content: space-between; align-items: center; }
+  .barra img { height: 40px; display: block; }
+  .sello { display: inline-flex; align-items: center; gap: 7px; font-size: 12px; font-weight: 600; background: rgba(255, 255, 255, .16); padding: 6px 11px; border-radius: 999px; }
+  .bandera { width: 20px; height: 13px; border-radius: 2px; background: linear-gradient(#0F47AF 0 33%, #fff 33% 67%, #0F47AF 67%); flex: none; }
+
+  /* tarjeta de perfil */
+  .perfil { margin: -70px 16px 0; background: var(--card); border-radius: 26px; box-shadow: 0 18px 44px rgba(14, 42, 77, .12); padding: 0 20px 22px; text-align: center; position: relative; z-index: 2; }
+  .foto { width: 118px; height: 118px; border-radius: 50%; margin: -59px auto 0; display: block; object-fit: cover; border: 5px solid #fff; box-shadow: 0 10px 26px rgba(14, 42, 77, .2); background: #DCE6EE; }
+  .perfil h1 { font-size: 25px; line-height: 1.2; color: var(--ink); margin-top: 12px; font-weight: 700; }
+  .cargo { font-size: 15px; color: var(--muted); margin-top: 2px; }
+  .cargo b { color: var(--primary); font-weight: 600; }
+  .frase { font-size: 15px; line-height: 1.55; margin-top: 12px; }
+
+  .acciones { display: grid; gap: 10px; margin-top: 18px; }
+  .btn { display: flex; align-items: center; justify-content: center; gap: 10px; min-height: 54px; border-radius: 16px; border: 0; font-weight: 600; font-size: 16px; text-decoration: none; cursor: pointer; transition: transform .12s ease, box-shadow .12s ease; -webkit-tap-highlight-color: transparent; }
+  .btn:active { transform: scale(.98); }
+  .btn svg { width: 22px; height: 22px; flex: none; }
+  .btn-principal { background: var(--wa); color: #fff; box-shadow: 0 10px 22px rgba(31, 175, 90, .32); font-size: 17px; }
+  .btn-secundario { background: var(--primary-light); color: var(--primary-dark); }
+  .fila { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+  .fila .btn { flex-direction: column; gap: 4px; min-height: 70px; font-size: 13px; background: var(--bg); color: var(--ink); }
+  .fila .btn svg { color: var(--primary); }
+
+  /* bloques */
+  .bloque { margin: 16px 16px 0; background: var(--card); border-radius: 22px; padding: 20px; box-shadow: 0 8px 24px rgba(14, 42, 77, .06); }
+  .bloque h2 { font-size: 18px; color: var(--ink); line-height: 1.3; }
+  .bloque h2 span { color: var(--primary); }
+  .fe { display: inline-flex; align-items: center; gap: 7px; margin-top: 14px; font-size: 14px; font-weight: 600; color: #fff; background: linear-gradient(90deg, var(--primary), #0FA5AE); padding: 7px 14px; border-radius: 999px; }
+  .mods { list-style: none; display: flex; flex-wrap: wrap; gap: 7px; margin-top: 12px; }
+  .mods li { font-size: 13.5px; font-weight: 600; color: var(--ink); background: var(--primary-light); padding: 6px 12px; border-radius: 999px; }
+  .ck { list-style: none; display: grid; gap: 10px; margin-top: 16px; padding-top: 16px; border-top: 1px solid var(--line); }
+  .ck li { display: flex; gap: 10px; align-items: flex-start; font-size: 15px; line-height: 1.45; }
+  .ck li::before { content: ""; flex: none; width: 22px; height: 22px; border-radius: 7px; margin-top: 1px;
+    background: var(--secondary-light) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%230E7C84' stroke-width='3.2' stroke-linecap='round'%3E%3Cpath d='M5 12l5 5L20 7'/%3E%3C/svg%3E") center / 14px no-repeat; }
+  .ck b { color: var(--ink); font-weight: 600; }
+  .web { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-top: 16px; padding: 14px 16px; border-radius: 16px; background: var(--bg); text-decoration: none; font-weight: 600; color: var(--ink); font-size: 15px; }
+  .web small { display: block; font-weight: 400; color: var(--muted); font-size: 13px; }
+  .web svg { width: 20px; height: 20px; color: var(--primary); flex: none; }
+  .pie { text-align: center; font-size: 12.5px; color: var(--muted); margin-top: 22px; padding: 0 20px; }
+
+  /* hojas (agendar demo y QR) */
+  .velo { position: fixed; inset: 0; background: rgba(14, 42, 77, .45); opacity: 0; pointer-events: none; transition: opacity .2s; z-index: 20; }
+  .hoja { position: fixed; left: 0; right: 0; bottom: 0; max-width: 460px; margin: 0 auto; background: #fff; border-radius: 26px 26px 0 0; padding: 10px 20px calc(22px + env(safe-area-inset-bottom)); transform: translateY(105%); visibility: hidden; transition: transform .26s cubic-bezier(.2, .8, .2, 1), visibility .26s; z-index: 21; max-height: 92vh; overflow-y: auto; }
+  .abierta .velo { opacity: 1; pointer-events: auto; }
+  .hoja.activa { transform: none; visibility: visible; }
+  .asa { width: 44px; height: 5px; border-radius: 3px; background: var(--line); margin: 0 auto 14px; }
+  .hoja h3 { font-size: 20px; color: var(--ink); }
+  .hoja .sub { font-size: 14px; color: var(--muted); margin-top: 2px; }
+  .campo { margin-top: 18px; }
+  .campo label, .campo .et { display: block; font-size: 14px; font-weight: 600; color: var(--ink); margin-bottom: 8px; }
+  .campo .et small, .campo label small { font-weight: 400; color: var(--muted); }
+  .campo input { width: 100%; height: 50px; border: 1.5px solid var(--line); border-radius: 14px; padding: 0 14px; font-size: 16px; background: #fff; outline: none; }
+  .campo input:focus { border-color: var(--primary); box-shadow: 0 0 0 3px rgba(27, 132, 255, .15); }
+  .chips { display: flex; flex-wrap: wrap; gap: 8px; }
+  .chip { border: 1.5px solid var(--line); background: #fff; border-radius: 999px; padding: 9px 15px; font-size: 14.5px; font-weight: 500; cursor: pointer; -webkit-tap-highlight-color: transparent; }
+  .chip[aria-pressed="true"] { background: var(--primary); border-color: var(--primary); color: #fff; }
+  .hoja .btn-principal { width: 100%; margin-top: 22px; }
+  .aviso { font-size: 12.5px; color: var(--muted); text-align: center; margin-top: 10px; }
+  .qr-caja { margin: 18px auto 0; width: 230px; padding: 16px; border-radius: 22px; border: 1px solid var(--line); background: #fff; }
+  .qr-caja img { width: 100%; display: block; }
+  .qr-url { text-align: center; font-size: 14px; font-weight: 600; color: var(--ink); margin-top: 12px; }
+  .cerrar { display: block; width: 100%; margin-top: 16px; background: none; border: 0; color: var(--muted); font-weight: 600; padding: 10px; cursor: pointer; }
+
+  .toast { position: fixed; left: 50%; bottom: 24px; transform: translate(-50%, 20px); background: var(--ink); color: #fff; padding: 11px 18px; border-radius: 999px; font-size: 14px; opacity: 0; transition: .2s; z-index: 30; pointer-events: none; }
+  .toast.ver { opacity: 1; transform: translate(-50%, 0); }
+  @media (min-width: 700px) { body { padding: 30px 0; } .cab { border-radius: 32px; } }
+  @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+</style>
+</head>
+<body>
+<main class="marco">
+
+  <header class="cab">
+    <div class="barra">
+      <img src="../img/logos/mi-chero-dental-blanco.png" alt="MiChero Dental">
+      <span class="sello"><span class="bandera"></span>Hecho en El Salvador</span>
+    </div>
+  </header>
+
+  <section class="perfil">
+    <img class="foto" src="victor.jpg" alt="Victor Castillo" width="236" height="236">
+    <h1>Victor Castillo</h1>
+    <p class="cargo"><b>Cofundador</b> · MiChero Dental</p>
+    <p class="frase">Le ayudo a tener su clínica en orden, sin límites y con la facturación electrónica integrada.</p>
+
+    <div class="acciones">
+      <button class="btn btn-principal" type="button" data-abrir="demo">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.3 0 .5l-.4.6-.3.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3z"/></svg>
+        Agendar una demo gratis
+      </button>
+      <a class="btn btn-secundario" href="victor-castillo.vcf" download="Victor Castillo - MiChero Dental.vcf">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="4"/><path d="M2 21v-1a7 7 0 0 1 11-5.7"/><path d="M19 14v6M16 17h6"/></svg>
+        Guardar mi contacto
+      </a>
+      <div class="fila">
+        <a class="btn" href="tel:+50377387938">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>
+          Llamar
+        </a>
+        <button class="btn" type="button" id="compartir">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/></svg>
+          Compartir
+        </button>
+        <button class="btn" type="button" data-abrir="qr">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 14h3v3h-3zM20 14v.01M14 20h.01M17 20h4v-3"/></svg>
+          Mi QR
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <section class="bloque">
+    <h2>Todo su consultorio,<br><span>en un solo sistema.</span></h2>
+    <span class="fe">
+      <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 21V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16l-3-2-2 2-2-2-2 2-2-2-3 2"/><path d="M9 7h6M9 11h6"/></svg>
+      Facturación electrónica
+    </span>
+    <ul class="mods"><li>Agenda</li><li>Expediente</li><li>Odontograma</li><li>Odontopediatría</li><li>Presupuestos</li><li>Cobros</li><li>Laboratorio</li><li>Ortodoncia</li></ul>
+    <ul class="ck">
+      <li><span><b>Sin límite</b> de personal ni pacientes</span></li>
+      <li><span><b>Migramos sus pacientes</b> de su sistema anterior</span></li>
+      <li><span><b>Capacitación y soporte</b> por WhatsApp</span></li>
+      <li><span><b>Funciona en PC, tablet y celular</b>, sin instalar nada</span></li>
+    </ul>
+    <a class="web" href="https://dental.micherotech.com/" target="_blank" rel="noopener">
+      <span>Conozca MiChero Dental<small>dental.micherotech.com</small></span>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M8 7h9v9"/></svg>
+    </a>
+  </section>
+
+  <p class="pie">MI CHERO TECH, S.A.S. de C.V. · El Salvador</p>
+</main>
+
+<div class="velo" id="velo"></div>
+
+<!-- hoja: agendar demo -->
+<section class="hoja" id="hoja-demo" role="dialog" aria-modal="true" aria-labelledby="t-demo">
+  <div class="asa"></div>
+  <h3 id="t-demo">Agendar una demo</h3>
+  <p class="sub">Son 20 minutos, sin compromiso. Le escribo por WhatsApp para confirmar.</p>
+  <div class="campo">
+    <label for="clinica">Nombre de su clínica <small>(opcional)</small></label>
+    <input id="clinica" type="text" autocomplete="organization" placeholder="Ej.: Clínica Dental Sonrisas" maxlength="80">
+  </div>
+  <div class="campo">
+    <span class="et">¿Qué horario le queda mejor? <small>(opcional)</small></span>
+    <div class="chips" data-grupo="horario">
+      <button class="chip" type="button" aria-pressed="false">Mañana</button>
+      <button class="chip" type="button" aria-pressed="false">Tarde</button>
+      <button class="chip" type="button" aria-pressed="false">Noche</button>
+    </div>
+  </div>
+  <div class="campo">
+    <span class="et">¿Dónde la prefiere? <small>(opcional)</small></span>
+    <div class="chips" data-grupo="lugar">
+      <button class="chip" type="button" aria-pressed="false">En mi clínica</button>
+      <button class="chip" type="button" aria-pressed="false">Por videollamada</button>
+    </div>
+  </div>
+  <a class="btn btn-principal" id="enviar-demo" href="#" target="_blank" rel="noopener">
+    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.3 0 .5l-.4.6-.3.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3z"/></svg>
+    Enviar por WhatsApp
+  </a>
+  <p class="aviso">Se abre WhatsApp con el mensaje listo. Usted decide si lo envía.</p>
+  <button class="cerrar" type="button" data-cerrar>Cerrar</button>
+</section>
+
+<!-- hoja: QR -->
+<section class="hoja" id="hoja-qr" role="dialog" aria-modal="true" aria-labelledby="t-qr">
+  <div class="asa"></div>
+  <h3 id="t-qr">Escanee para guardar esta página</h3>
+  <p class="sub">Muéstrelo desde su pantalla a quien le quiera compartir.</p>
+  <div class="qr-caja"><img src="qr.svg" alt="Código QR de esta página"></div>
+  <p class="qr-url">dental.micherotech.com/victor</p>
+  <button class="cerrar" type="button" data-cerrar>Cerrar</button>
+</section>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function () {
+  var TEL = '50377387938', URL = 'https://dental.micherotech.com/victor/';
+  var body = document.body, abierta = null;
+
+  function abrir(nombre) {
+    abierta = document.getElementById('hoja-' + nombre);
+    body.classList.add('abierta'); abierta.classList.add('activa');
+    var f = abierta.querySelector('input'); if (f && matchMedia('(min-width: 700px)').matches) f.focus();
+  }
+  function cerrar() {
+    if (!abierta) return;
+    abierta.classList.remove('activa'); body.classList.remove('abierta'); abierta = null;
+  }
+  document.querySelectorAll('[data-abrir]').forEach(function (b) { b.addEventListener('click', function () { abrir(b.dataset.abrir); }); });
+  document.querySelectorAll('[data-cerrar]').forEach(function (b) { b.addEventListener('click', cerrar); });
+  document.getElementById('velo').addEventListener('click', cerrar);
+  addEventListener('keydown', function (e) { if (e.key === 'Escape') cerrar(); });
+
+  // chips de un solo valor por grupo (tocar otra vez lo desmarca)
+  document.querySelectorAll('.chips').forEach(function (g) {
+    g.addEventListener('click', function (e) {
+      var c = e.target.closest('.chip'); if (!c) return;
+      var ya = c.getAttribute('aria-pressed') === 'true';
+      g.querySelectorAll('.chip').forEach(function (x) { x.setAttribute('aria-pressed', 'false'); });
+      c.setAttribute('aria-pressed', String(!ya));
+      armar();
+    });
+  });
+  function valor(grupo) { var c = document.querySelector('[data-grupo="' + grupo + '"] [aria-pressed="true"]'); return c ? c.textContent.trim().toLowerCase() : ''; }
+  function armar() {
+    var clinica = document.getElementById('clinica').value.trim();
+    var t = 'Hola Victor, quiero una demo de MiChero Dental.';
+    if (clinica) t += '\nClínica: ' + clinica;
+    var h = valor('horario'), l = valor('lugar');
+    if (h) t += '\nMe queda mejor: ' + h;
+    if (l) t += '\nPrefiero: ' + l;
+    document.getElementById('enviar-demo').href = 'https://wa.me/' + TEL + '?text=' + encodeURIComponent(t);
+  }
+  document.getElementById('clinica').addEventListener('input', armar);
+  armar();
+
+  function aviso(txt) {
+    var t = document.getElementById('toast'); t.textContent = txt; t.classList.add('ver');
+    clearTimeout(aviso.t); aviso.t = setTimeout(function () { t.classList.remove('ver'); }, 2200);
+  }
+  document.getElementById('compartir').addEventListener('click', function () {
+    var datos = { title: 'Victor Castillo · MiChero Dental', text: 'Le comparto el contacto de Victor, de MiChero Dental:', url: URL };
+    if (navigator.share) { navigator.share(datos).catch(function () {}); return; }
+    if (navigator.clipboard) navigator.clipboard.writeText(URL).then(function () { aviso('Enlace copiado'); }, function () { aviso(URL); });
+    else aviso(URL);
+  });
+})();
+</script>
+</body>
+</html>
